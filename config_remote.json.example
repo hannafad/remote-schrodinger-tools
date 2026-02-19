@@ -1,0 +1,41 @@
+{
+  "schrodinger": {
+    "installation_path": "/opt/schrodinger2025-1",
+    "license_path": "/opt/schrodinger/licenses",
+    "license_file": "YOUR_LICENSE.serverid.lic"
+  },
+  "jobs": {
+    "directory": "jobs",
+    "timeout": 3600,
+    "check_interval": 30,
+    "progress_interval": 300,
+    "results_directory": "results",
+    "monitor_interval": 60,
+    "max_concurrent_jobs": 5
+  },
+  "ligands": {
+    "directory": "ligands",
+    "supported_formats": [".sdf", ".mol", ".mol2", ".mae"]
+  },
+  "grids": {
+    "directory": "grids",
+    "supported_formats": [".zip", ".grd"]
+  },
+  "docking": {
+    "precision": "SP",
+    "poses_per_ligand": 5,
+    "postdock_poses": 1,
+    "pose_output_type": "poseviewer",
+    "remove_elements_flag": true,
+    "default_host": "batch-small"
+  },
+  "remote": {
+    "hostname": "your-server.university.edu",
+    "username": "your_username",
+    "key_file": "~/.ssh/id_rsa",
+    "password": null,
+    "port": 22,
+    "remote_workspace": "~/",
+    "timeout": 30
+  }
+} 

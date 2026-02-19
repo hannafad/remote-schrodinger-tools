@@ -32,4 +32,58 @@ Thumbs.db
 .idea/
 *.swp
 *.swo
-*~ 
+*~
+
+# Generated job files
+*.in
+*.sh.o*
+*.sh.e*
+run-*-jobs_*.sh
+
+# Ligand and grid files (usually large)
+ligands/
+grids/
+
+# Configuration files with sensitive information
+config_remote.json
+
+# Schrodinger output files
+*.out
+*.maegz
+*.zip
+*.csv
+*.mae
+*.sdf
+
+# Runtime files
+*.pid
+*.lock
+
+# Temporary files
+tmp/
+temp/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+env/
+
+# Automation-specific
+logs/
+results/
+*.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
